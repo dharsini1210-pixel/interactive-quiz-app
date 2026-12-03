@@ -8,13 +8,13 @@ A responsive, logic-driven interactive quiz application built with **Next.js (Ap
 ## Screenshots
 
 ### Home & Topic Selection
-![QuizPulse Home and Topic Selection](./public/screenshots/quiz-home.png)
+![QuizPulse Home and Topic Selection](./screenshots/quiz-home.jpg)
 
 ### Timed Interactive Assessment
-![QuizPulse Timed Question View](./public/screenshots/quiz-question.png)
+![QuizPulse Timed Question View](./screenshots/quiz-question.jpg)
 
 ### Score Summary & Answer Review
-![QuizPulse Results and Answer Explanations](./public/screenshots/quiz-results.png)
+![QuizPulse Results and Answer Explanations](./screenshots/quiz-results.jpg)
 
 ## Features
 - **4 Technical Domains & 3 Difficulty Levels:** Web Development, JavaScript & React, CS Fundamentals, and Tech & Cloud across Easy, Medium, and Hard modes.
