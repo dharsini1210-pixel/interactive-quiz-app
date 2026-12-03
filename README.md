@@ -34,3 +34,11 @@ A responsive, logic-driven interactive quiz application built with **Next.js (Ap
    ```bash
    git clone [https://github.com/dharsini1210-pixel/interactive-quiz-app.git](https://github.com/dharsini1210-pixel/interactive-quiz-app.git)
    cd interactive-quiz-app
+
+Install dependencies:
+    Bash
+    npm install
+
+Run the development server:
+    npm run dev
+    Open http://localhost:3000 in your browser.
